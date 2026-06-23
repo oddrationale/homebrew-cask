@@ -1,0 +1,19 @@
+Casks/a/annotate.rb
+  s_6c7fcc4f22dafc::t_f5821f856fb5e0 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.9",
+  "base_commit_sha": "c13faed571764864fb48485ac9e2cbb673169eb0",
+  "prompts": {},
+  "sessions": {
+    "s_6c7fcc4f22dafc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "329910f4-095f-4672-9445-c7e54267e00c",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Dariel Dato-on <293921406+darieldatoon@users.noreply.github.com>"
+    }
+  }
+}
